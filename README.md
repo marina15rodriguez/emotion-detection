@@ -86,6 +86,20 @@ emotion-detection/
 
 ---
 
+## Try it with your webcam
+
+```bash
+git clone https://github.com/marina15rodriguez/emotion-detection
+cd emotion-detection
+pip install -r requirements.txt
+pip install "numpy<2"
+python src/demo.py
+```
+
+The trained model is included — no training needed. Press **Q** to quit, **S** to save a snapshot.
+
+---
+
 ## Getting started
 
 ### 1. Install dependencies
